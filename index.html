@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Гражданское общество в Узбекистане: этапы и перспективы</title>
+  <link rel="shortcut icon" href="img/ico.png" type="image/png">
+  <style>
+    :root{
+      --bg:#0f1b2b; --card:#13243a; --text:#eaf0f8; --muted:#b7c3d6; --gold:#d4af37;
+      --shadow:0 8px 22px rgba(0,0,0,.35); --good:#51d68a; --bad:#ff6b6b; --line:rgba(212,175,55,.28);
+    }
+    *{ box-sizing:border-box; } html,body{ overflow-x:hidden; }
+    body{ font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif; margin:0; padding:0;
+      background:url('./img/BG.png') no-repeat center/cover fixed; background-color:var(--bg); color:var(--text); }
+    header{ background:var(--bg); color:#fff; padding:20px; text-align:center; margin-bottom:20px;
+      border-bottom:1px solid rgba(212,175,55,.35); position:sticky; top:0; z-index:5; }
+    header img{ width:65px; margin-right:10px; vertical-align:middle; }
+    header h1{ display:inline-block; font-size:22px; margin:0; line-height:1.25; }
+    .container{ padding:20px; max-width:900px; margin:0 auto; background:var(--card);
+      border-radius:10px; box-shadow:var(--shadow); }
+    p{ font-size:18px; line-height:1.6; } ul{ margin-left:20px; font-size:18px; } ul li{ margin:6px 0; }
+    h2{ color:#fff; margin-top:20px; font-size:25px; position:relative; }
+    h2::after{ content:""; display:block; height:3px; width:84px; margin-top:8px;
+      background:linear-gradient(90deg,transparent,var(--gold),transparent); border-radius:999px; }
+    .image-container{ text-align:center; margin:16px 0; }
+    .image-container img{ max-width:100%; height:auto; border-radius:10px;
+      transition:transform .3s ease, box-shadow .3s ease; box-shadow:0 6px 16px rgba(0,0,0,.35); }
+    .image-container img:hover{ transform:scale(1.04); box-shadow:0 14px 28px rgba(0,0,0,.45); }
+    .image-container .caption{ margin-top:8px; font-size:14px; color:var(--muted); }
+    .grid-2{ display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+    @media (max-width:880px){ .grid-2{ grid-template-columns:1fr; } }
+    .card{ background:#0f2136; border:1px solid rgba(212,175,55,.18); border-radius:12px; padding:14px; }
+    .callout{ border:1px solid rgba(212,175,55,.35); background:#0a1524; border-left:4px solid var(--gold);
+      border-radius:10px; padding:12px 14px; margin:12px 0; }
+    .callout h3{ margin:0 0 6px 0; font-size:18px; color:var(--gold); letter-spacing:.3px; }
+    .muted{ color:var(--muted); font-size:16px; }
+
+    /* Табличные блоки (если нужны) */
+    .table{ width:100%; border-collapse:collapse; margin:10px 0; font-size:16px; }
+    .table th,.table td{ border:1px solid var(--line); padding:10px; vertical-align:top; }
+    .table th{ background:#0e1f34; color:#fff; text-align:left; }
+
+    /* Мини-практикум */
+    .btn{ padding:10px 14px; background:transparent; border-radius:8px; border:1px solid var(--gold);
+      color:var(--text); cursor:pointer; transition:.2s ease; display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; }
+    .btn:hover{ background:rgba(212,175,55,.1); transform:translateY(-1px); }
+    .btn:focus-visible{ outline:2px solid var(--gold); outline-offset:2px; }
+    .form-control{ width:100%; padding:10px 12px; border-radius:8px; border:1px solid rgba(212,175,55,.35);
+      background:#0a1524; color:var(--text); }
+    .q-row{ display:grid; grid-template-columns:minmax(0,1fr) auto; gap:10px; align-items:center; }
+    .q-row > *{ min-width:0; }
+    .q-feedback{ margin-top:6px; font-size:.95rem; }
+    .ok{ color:var(--good); font-weight:600; } .bad{ color:var(--bad); font-weight:600; }
+    @media (max-width:700px){ .container{ padding:16px; } h2{ font-size:22px; } p,ul{ font-size:17px; }
+      .q-row{ grid-template-columns:1fr; } .btn{ width:100%; } }
+    footer{ text-align:center; padding:10px; background:var(--bg); color:#fff; margin-top:20px;
+      border-top:1px solid rgba(212,175,55,.35); }
+
+    /* Анимация появления */
+    section{ will-change:transform,opacity; }
+    .reveal{ opacity:0; transform:translateY(14px); transition:opacity .55s ease, transform .6s ease; }
+    .reveal.inview{ opacity:1; transform:none; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+    <h1>2.4. Основные этапы и перспективы гражданского общества в Узбекистане</h1>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>От сильного государства — к сильному гражданскому обществу (с 2000 г.)</h2>
+      <p>С начала 2000-х в стране усилились демократическое обновление и модернизация. Ключевая установка этапа — поэтапный переход <strong>«от сильного государства — к сильному гражданскому обществу»</strong>: укрепление национальной государственности, расширение прав и свобод граждан, углубление демократизации и либерализации экономики и политики.</p>
+      <div class="image-container">
+        <img src="./img/K1.png" alt="Этапы 2000–2021: от сильного государства к сильному обществу">
+        <div class="caption">ключевые реформы и институты гражданского общества</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Приоритеты IX сессии Олий Мажлиса (2002)</h2>
+      <p>На IX сессии Олий Мажлиса (2002) первый Президент И.А. Каримов предложил новые принципы реализации реформ; <strong>семь приоритетных направлений</strong> определили углубление построения гражданского общества и усиление роли ННО/НКО.</p>
+      <div class="image-container">
+        <img src="./img/K2.png" alt="IX сессия Олий Мажлиса, 2002 год">
+        <div class="caption">приоритеты реформ и роль ННО/НКО</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Концепция 2010 года</h2>
+      <p><strong>12 ноября 2010</strong> И.А. Каримов представил Концепцию дальнейшего углубления демократических реформ и формирования гражданского общества: подведение итогов и постановка задач на следующий этап.</p>
+      <div class="card">
+        <p><strong>Структура Концепции (6 частей):</strong> демократизация власти и управления; судебно-правовая система; информационная сфера и свобода слова; избирательное право и законодательство; институты гражданского общества; дальнейшая либерализация рыночной экономики.</p>
+      </div>
+      <div class="image-container">
+        <img src="./img/K3.png" alt="Выступление 12.11.2010 — Концепция демократических реформ">
+        <div class="caption">представление Концепции демократических реформ</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Демократизация власти и правовая система</h2>
+      <div class="grid-2">
+        <div class="card">
+          <p><strong>Государственная власть:</strong> изменения в ст. <strong>78, 89, 93, 96, 98</strong> Конституции: кандидатуру Премьер-министра выдвигает партия(и), набравшая наибольшее число мест; Президент в 10-дневный срок вносит её на утверждение палат Олий Мажлиса.</p>
+          <p><strong>Судебно-правовая сфера:</strong> усилена и независимость адвокатуры; либерализована система наказаний и классификация преступлений; право выдачи санкций передано судам.</p>
+        </div>
+        <div class="card">
+          <p><strong>Информационная сфера:</strong> принят пакет законов («Об открытости деятельности органов власти», «О телерадиовещании», «Об экономических основах деятельности СМИ», «О гарантиях государственной поддержки СМИ» и др.) — около десяти актов, расширяющих свободу слова и информации.</p>
+          <p><strong>Избирательное право:</strong> последовательная либерализация и совершенствование процедур (в т.ч. по досрочному голосованию и гласности работы участковых комиссий).</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Институты гражданского общества и диалог с народом</h2>
+      <p>В стране действует более <strong>9 тыс.</strong> ННО/НКО; работают филиалы и представительства <strong>29</strong> международных и зарубежных НПО. В <strong>2017</strong> принят пакет мер поддержки ключевых организаций: Фонд «Нуроний», Союз молодежи, Кенгаш фермерских и дехканских хозяйств и владельцев приусадебных участков, ТПП, органы самоуправления.</p>
+      <p><strong>2016:</strong> запущены <em>виртуальные приёмные</em> Премьер-министра (pm.gov.uz) и <em>Народные приёмные</em>; <strong>2017</strong> — «Год диалога с народом и интересов человека». На базе Народных приёмных создано <strong>Агентство по государственным услугам</strong>.</p>
+      <div class="image-container">
+        <img src="./img/K4.png" alt="Виртуальные и народные приёмные">
+        <div class="caption">Виртуальные приёмные и Народные приёмные: новый формат обратной связи</div>
+      </div>
+      <div class="callout">
+        <h3>Международная оценка</h3>
+        <p>На <strong>72-й сессии ГА ООН</strong> (2017) отмечено укрепление механизмов народовластия на практике; благодаря приёмным решены проблемы более миллиона граждан.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Стратегия действий 2017–2021</h2>
+      <p><strong>7 февраля 2017</strong> утверждена Стратегия действий по пяти приоритетным направлениям развития страны. Разработана на основе анализа проблем граждан и бизнеса, правоприменительной практики и зарубежного опыта; реализуется по этапам через ежегодные Госпрограммы.</p>
+      <div class="grid-2">
+        <div class="card">
+          <ul>
+            <li>Совершенствование госстроительства и общества.</li>
+            <li>Верховенство закона и реформа судебно-правовой системы.</li>
+            <li>Развитие экономики и либерализация.</li>
+            <li>Социальная сфера.</li>
+            <li>Безопасность, межнациональное согласие, внешняя политика.</li>
+          </ul>
+          <p><strong>Нацкомиссия (14 чел.)</strong> под председательством Президента контролирует сроки и качество исполнения.</p>
+        </div>
+        <div class="card">
+          <div class="image-container" style="margin:0;">
+            <img src="./img/K5.png" alt="Обложка Стратегии действий 2017–2021">
+            <div class="caption">Стратегия действий: пять приоритетов и годовые программы</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Пояснение терминов</h2>
+      <ul>
+        <li><strong>Концепция</strong> — система взглядов/проект развития определённой сферы.</li>
+        <li><strong>Санкция</strong> — юридическая мера ответственности с конкретными последствиями.</li>
+        <li><strong>Стратегия</strong> — долгосрочные цели и методы их достижения.</li>
+      </ul>
+    </section>
+
+    <!-- ===== Мини-практикум ===== -->
+    <section id="quiz">
+      <h2>Мини-практикум: проверим факты</h2>
+      <div class="card">
+
+        <div class="q-item">
+          <p><strong>1.</strong> В каком году была утверждена <strong>Стратегия действий</strong> по пяти приоритетным направлениям?</p>
+          <div class="q-row">
+            <input id="q1" type="text" inputmode="numeric" placeholder="Например: 2017" class="form-control">
+            <button class="btn" onclick="checkQ1()">Проверить</button>
+          </div>
+          <div id="q1fb" class="q-feedback"></div>
+        </div>
+
+        <hr style="border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.6),transparent);margin:12px 0;">
+
+        <div class="q-item">
+          <p><strong>2.</strong> Кто представил в <strong>2010 году</strong> Концепцию демократических реформ и формирования гражданского общества?</p>
+          <div class="q-row">
+            <select id="q2" class="form-control">
+              <option value="">— выберите —</option>
+              <option value="karimov">И.А. Каримов</option>
+              <option value="mirziyoyev">Ш.М. Мирзиёев</option>
+              <option value="aripov">А.Н. Арипов</option>
+            </select>
+            <button class="btn" onclick="checkQ2()">Проверить</button>
+          </div>
+          <div id="q2fb" class="q-feedback"></div>
+        </div>
+
+        <hr style="border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.6),transparent);margin:12px 0;">
+
+        <div class="q-item">
+          <p><strong>3.</strong> Сколько <strong>частей</strong> включает Концепция, представленная в 2010 году?</p>
+          <div class="q-row">
+            <input id="q3" type="text" inputmode="numeric" placeholder="Например: 6" class="form-control">
+            <button class="btn" onclick="checkQ3()">Проверить</button>
+          </div>
+          <div id="q3fb" class="q-feedback"></div>
+        </div>
+
+      </div>
+      <p class="muted" style="margin-top:10px;">Подсказка: см. разделы «Концепция 2010 года» и «Стратегия действий 2017–2021».</p>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025–2026 Блочный проект GPT/Leader — «Гражданское общество в Узбекистане»
+  </footer>
+
+  <script>
+    // Мини-практикум
+    function checkQ1(){
+      const raw = (document.getElementById('q1').value || '').trim();
+      const val = raw.replace(/\D/g,''); // оставим только цифры
+      const fb = document.getElementById('q1fb');
+      if(!val){ fb.innerHTML = '<span class="bad">Введите год.</span>'; return; }
+      if(val === '2017'){
+        fb.innerHTML = '<span class="ok">Верно!</span> Стратегия действий утверждена <strong>7 февраля 2017 года</strong>.';
+      } else {
+        fb.innerHTML = '<span class="bad">Неверно.</span> Подумайте о документе, задавшем пять приоритетов в 2017–2021 гг.';
+      }
+    }
+    function checkQ2(){
+      const val = document.getElementById('q2').value;
+      const fb = document.getElementById('q2fb');
+      if(!val){ fb.innerHTML = '<span class="bad">Сделайте выбор.</span>'; return; }
+      if(val === 'karimov'){
+        fb.innerHTML = '<span class="ok">Верно!</span> Концепцию представил <strong>Ислам Абдуганиевич Каримов</strong> (12.11.2010).';
+      } else {
+        fb.innerHTML = '<span class="bad">Неверно.</span> Речь шла на совместном заседании палат Олий Мажлиса в 2010 г.';
+      }
+    }
+    function checkQ3(){
+      const val = (document.getElementById('q3').value || '').trim();
+      const fb = document.getElementById('q3fb');
+      if(!val){ fb.innerHTML = '<span class="bad">Введите число.</span>'; return; }
+      if(val === '6'){
+        fb.innerHTML = '<span class="ok">Верно!</span> Концепция включает <strong>шесть</strong> частей/блоков.';
+      } else {
+        fb.innerHTML = '<span class="bad">Неверно.</span> Вспомните перечисление: власть и управление; суд; информация; выборы; институты ГО; экономика.';
+      }
+    }
+
+    // Плавное появление секций
+    const sections = Array.from(document.querySelectorAll('section'));
+    sections.forEach(s => s.classList.add('reveal'));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if(e.isIntersecting){ e.target.classList.add('inview'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
+    sections.forEach(s => io.observe(s));
+  </script>
+</body>
+</html>
+
+
